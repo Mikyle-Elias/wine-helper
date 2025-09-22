@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wine Helper</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <div class="app">
+    <h1>🍷 Wine Helper</h1>
+    <input id="wineInput" type="text" placeholder="Enter wine name..." />
+    <button onclick="getWineTips()">Get Tips</button>
+    <div id="result"></div>
+    <button onclick="saveFavorite()">⭐ Save to Favorites</button>
+    <h2>Favorites</h2>
+    <ul id="favorites"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
